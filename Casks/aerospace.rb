@@ -1,8 +1,8 @@
 cask "aerospace" do
-  version "63e0976b"
-  sha256 "33ba7a5b9dc888b2c492426ab0338617c581500a208082e4fadb22b66ed6bd6f"
+  version "2026.05.18-cycle"
+  sha256 "a86ea91d3dba39a70d1af46433708a17c0e595e32a08e1b110de992f067ea846"
 
-  url "https://github.com/ralston/homebrew-aerospace/releases/download/v63e0976b/AeroSpace-v63e0976b.zip"
+  url "https://github.com/ralston/homebrew-aerospace/releases/download/v2026.05.18-cycle/AeroSpace-v2026.05.18-cycle.zip"
   name "AeroSpace"
   desc "AeroSpace (ralston's build) with workspace-cycle-recent"
   homepage "https://github.com/nikitabobko/AeroSpace"
